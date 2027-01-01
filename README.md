@@ -1,4 +1,5 @@
 ## YAPP!
+![YAPP: 1 + 2 * 3 parsed into a syntax tree](assets/thumbnail.png)
 Yet another pratt parser!
 
 Built test-first, in Go. Supports binary operators with precedence
